@@ -73,9 +73,9 @@ export const Nav = () => {
             }
           }}
           className="flex items-center gap-2 shrink-0"
-          aria-label="Accueil The FABRIQUE"
+          aria-label="Accueil CLEVER AFRICA"
         >
-          <img src={logo} alt="The FABRIQUE" className="h-5 md:h-7 w-auto" />
+          <img src={logo} alt="CLEVER AFRICA" className="h-5 md:h-7 w-auto" />
         </Link>
 
         <div className="hidden md:flex">

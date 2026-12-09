@@ -24,7 +24,7 @@ export const Footer = () => {
           <div className="flex flex-col items-start md:col-span-5">
             <img
               src={logo}
-              alt="The FABRIQUE"
+              alt="CLEVER AFRICA"
               className="h-auto w-[165px] object-contain object-left"
             />
             <p className="mt-8 max-w-[380px] text-base md:text-lg font-normal leading-relaxed text-foreground/60">
@@ -74,7 +74,7 @@ export const Footer = () => {
 
         <div className="border-t border-foreground/10 py-7">
           <p className="text-xs font-medium uppercase tracking-widest text-foreground/50">
-            © 2026 The Fabrique. Tous droits réservés.
+            © 2026 Clever Africa. Tous droits réservés.
           </p>
         </div>
       </div>

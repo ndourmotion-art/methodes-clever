@@ -7,12 +7,12 @@ const sections = [
   {
     title: "1. Utilisation de notre site",
     paragraphs: [
-      "Le site de The FABRIQUE est mis à disposition à titre d'information générale sur notre entreprise, notre travail créatif, nos services, notre portfolio, nos projets et nos activités.",
+      "Le site de CLEVER AFRICA est mis à disposition à titre d'information générale sur notre entreprise, notre travail créatif, nos services, notre portfolio, nos projets et nos activités.",
       "Vous vous engagez à utiliser ce site uniquement à des fins licites et d'une manière qui ne saurait :",
     ],
     items: [
       "Enfreindre une loi ou une réglementation applicable ;",
-      "Porter atteinte aux droits de The FABRIQUE ou de tout tiers ;",
+      "Porter atteinte aux droits de CLEVER AFRICA ou de tout tiers ;",
       "Tenter d'accéder sans autorisation à notre site, nos systèmes ou nos données ;",
       "Perturber le fonctionnement, la sécurité ou la disponibilité du site ;",
       "Utiliser nos contenus à des fins frauduleuses, trompeuses ou commerciales non autorisées.",
@@ -24,7 +24,7 @@ const sections = [
       "Sauf indication contraire, l'ensemble des contenus présents sur ce site — notamment, sans s'y limiter :",
     ],
     items: [
-      "Le nom et le logo The FABRIQUE ;",
+      "Le nom et le logo CLEVER AFRICA ;",
       "Les textes et contenus rédactionnels ;",
       "Les photographies et images ;",
       "Les vidéos et films ;",
@@ -35,16 +35,16 @@ const sections = [
       "Tout autre contenu original ;",
     ],
     after: [
-      "appartient à The FABRIQUE ou lui est concédé sous licence, et est protégé par les lois applicables en matière de propriété intellectuelle.",
+      "appartient à CLEVER AFRICA ou lui est concédé sous licence, et est protégé par les lois applicables en matière de propriété intellectuelle.",
       "Vous pouvez consulter et accéder aux contenus de ce site pour un usage personnel ou informatif.",
-      "Vous ne pouvez pas reproduire, copier, modifier, distribuer, republier, vendre, concéder sous licence ou exploiter commercialement les contenus de notre site sans l'autorisation écrite préalable de The FABRIQUE.",
+      "Vous ne pouvez pas reproduire, copier, modifier, distribuer, republier, vendre, concéder sous licence ou exploiter commercialement les contenus de notre site sans l'autorisation écrite préalable de CLEVER AFRICA.",
     ],
   },
   {
     title: "3. Portfolio et travaux de tiers",
     paragraphs: [
-      "Notre site peut présenter des travaux créatifs, campagnes, publicités, films, photographies, marques, logos ou projets réalisés par The FABRIQUE pour des clients ou d'autres organisations.",
-      "La présence de marques, logos ou travaux de tiers sur notre site ne signifie pas nécessairement que The FABRIQUE en est le propriétaire.",
+      "Notre site peut présenter des travaux créatifs, campagnes, publicités, films, photographies, marques, logos ou projets réalisés par CLEVER AFRICA pour des clients ou d'autres organisations.",
+      "La présence de marques, logos ou travaux de tiers sur notre site ne signifie pas nécessairement que CLEVER AFRICA en est le propriétaire.",
       "Ces éléments restent la propriété de leurs détenteurs respectifs et sont présentés à des fins de portfolio, éditoriales, informatives ou promotionnelles.",
     ],
   },
@@ -53,7 +53,7 @@ const sections = [
     paragraphs: [
       "Nous mettons en œuvre des efforts raisonnables pour que les informations présentées sur ce site soient exactes et à jour.",
       "Nous ne garantissons toutefois pas que toutes les informations seront à tout moment complètes, exactes, actuelles ou exemptes d'erreurs.",
-      "The FABRIQUE se réserve le droit de modifier, mettre à jour, supprimer ou changer les contenus du site à tout moment et sans préavis.",
+      "CLEVER AFRICA se réserve le droit de modifier, mettre à jour, supprimer ou changer les contenus du site à tout moment et sans préavis.",
     ],
   },
   {
@@ -68,14 +68,14 @@ const sections = [
     paragraphs: [
       "Notre site peut contenir des liens vers des sites tiers, plateformes, comptes de réseaux sociaux ou autres ressources externes.",
       "Ces liens sont fournis à titre pratique et informatif.",
-      "The FABRIQUE ne contrôle pas et n'est pas responsable du contenu, de la disponibilité, de la sécurité, des pratiques de confidentialité ou des politiques des sites tiers.",
+      "CLEVER AFRICA ne contrôle pas et n'est pas responsable du contenu, de la disponibilité, de la sécurité, des pratiques de confidentialité ou des politiques des sites tiers.",
       "La consultation de sites externes via les liens présents sur notre site relève de votre seule initiative.",
     ],
   },
   {
     title: "7. Communications des utilisateurs",
     paragraphs: [
-      "Si vous contactez The FABRIQUE via notre site, par e-mail, formulaire de contact ou tout autre canal de communication, vous vous engagez à fournir des informations exactes et non trompeuses.",
+      "Si vous contactez CLEVER AFRICA via notre site, par e-mail, formulaire de contact ou tout autre canal de communication, vous vous engagez à fournir des informations exactes et non trompeuses.",
       "Vous ne devez pas utiliser nos canaux de communication pour transmettre des contenus illicites, abusifs, diffamatoires, frauduleux, menaçants ou malveillants.",
     ],
   },
@@ -100,13 +100,13 @@ const sections = [
     paragraphs: [
       "Les contenus de ce site sont fournis à titre d'information générale.",
       "Rien sur ce site ne doit être considéré comme un conseil professionnel, juridique, financier ou spécialisé.",
-      "The FABRIQUE ne garantit pas que les informations, supports ou contenus disponibles via le site répondront à vos besoins ou attentes particuliers.",
+      "CLEVER AFRICA ne garantit pas que les informations, supports ou contenus disponibles via le site répondront à vos besoins ou attentes particuliers.",
     ],
   },
   {
     title: "11. Limitation de responsabilité",
     paragraphs: [
-      "Dans les limites autorisées par la loi applicable, The FABRIQUE ne saurait être tenue responsable de tout préjudice direct, indirect, accessoire, consécutif ou autre résultant de l'utilisation ou de l'impossibilité d'utiliser ce site.",
+      "Dans les limites autorisées par la loi applicable, CLEVER AFRICA ne saurait être tenue responsable de tout préjudice direct, indirect, accessoire, consécutif ou autre résultant de l'utilisation ou de l'impossibilité d'utiliser ce site.",
       "Cela inclut, sans limitation, les préjudices résultant de :",
     ],
     items: [
@@ -129,8 +129,8 @@ const sections = [
   {
     title: "13. Droit applicable",
     paragraphs: [
-      "Les présentes conditions et politiques sont régies et interprétées conformément aux lois de la République du Rwanda, sauf disposition contraire de la loi applicable.",
-      "Tout litige relatif à l'utilisation de ce site relève de la compétence des tribunaux du Rwanda.",
+      "Les présentes conditions et politiques sont régies et interprétées conformément aux lois de la République du Sénégal, sauf disposition contraire de la loi applicable.",
+      "Tout litige relatif à l'utilisation de ce site relève de la compétence des tribunaux du Sénégal.",
     ],
   },
 ];
@@ -152,7 +152,7 @@ const TermsAndPoliciesPage = () => {
             Conditions et politiques
           </h1>
           <div className="mt-8 max-w-4xl space-y-5 text-lg font-medium leading-relaxed text-foreground/75 md:text-xl">
-            <p>Bienvenue sur le site de The FABRIQUE (« The FABRIQUE », « nous », « notre » ou « nos »).</p>
+            <p>Bienvenue sur le site de CLEVER AFRICA (« CLEVER AFRICA », « nous », « notre » ou « nos »).</p>
             <p>
               Les présentes conditions et politiques régissent votre utilisation de notre site et de ses contenus. En
               accédant à ce site ou en l'utilisant, vous acceptez de les respecter. Si vous n'acceptez pas l'une de ces
@@ -182,8 +182,8 @@ const TermsAndPoliciesPage = () => {
             <div className="space-y-5 text-base font-medium leading-relaxed text-foreground/75 md:text-lg">
               <p>Pour toute question relative aux présentes conditions et politiques ou à l'utilisation de notre site, vous pouvez nous contacter :</p>
               <address className="not-italic font-bold text-foreground">
-                The FABRIQUE<br />
-                Kigali, Rwanda<br />
+                CLEVER AFRICA<br />
+                Dakar, Sénégal<br />
                 E-mail : <a className="text-primary underline underline-offset-4" href="mailto:hello@methodesclever.com">hello@methodesclever.com</a>
               </address>
               <p>En accédant à ce site et en l'utilisant, vous reconnaissez avoir lu, compris et accepté les présentes conditions et politiques.</p>

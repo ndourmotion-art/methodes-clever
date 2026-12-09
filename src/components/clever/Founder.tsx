@@ -24,7 +24,7 @@ export const Founder = () => {
             </h2>
             <div className="mt-8 space-y-5 text-base md:text-lg text-foreground/75 max-w-xl">
               <p>
-                The FABRIQUE est une petite équipe senior obsédée par les détails qui rendent les marques inoubliables — typographie, mouvement, narration, rythme.
+                CLEVER AFRICA est une petite équipe senior obsédée par les détails qui rendent les marques inoubliables — typographie, mouvement, narration, rythme.
               </p>
               <p>
                 Nous accompagnons fondateurs, responsables marketing et acteurs culturels pour construire des systèmes d'identité et des contenus qui voyagent loin, sur le continent et dans le monde.

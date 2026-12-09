@@ -6,7 +6,7 @@ export const ContactBanner = () => {
       <div className="mx-auto max-w-[1600px] px-6 lg:px-10">
         <img
           src={mediaUrl("banniere-4.jpg")}
-          alt="The FABRIQUE — Ayez de l'impact avec nous"
+          alt="CLEVER AFRICA — Ayez de l'impact avec nous"
           className="w-full h-auto rounded-2xl"
           loading="lazy"
         />

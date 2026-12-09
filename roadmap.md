@@ -23,3 +23,5 @@
 - [x] Put Made in Passion on one extended line, enlarge the last work image, and add an all-works page with a centered View All Works button
 - [x] Replace the footer banner, correct Made with Passion, simplify project captions, restyle hero buttons, and add social icons
 - [x] Refine the hero heading, replace footer social icons with vertical text links, and add the Terms and Policies page
+- [x] Remplacer THE FABRIQUE par CLEVER AFRICA et Kigali, Rwanda par Dakar, Sénégal
+- [ ] Connecter le domaine methodesclever.com

@@ -100,8 +100,8 @@ const sections = [
   {
     title: "11. Droit applicable",
     paragraphs: [
-      "La présente politique de confidentialité est régie et interprétée conformément aux lois de la République du Rwanda, sauf disposition contraire de la loi applicable.",
-      "Tout litige relatif à l'utilisation de ce site relève de la compétence des tribunaux du Rwanda.",
+      "La présente politique de confidentialité est régie et interprétée conformément aux lois de la République du Sénégal, sauf disposition contraire de la loi applicable.",
+      "Tout litige relatif à l'utilisation de ce site relève de la compétence des tribunaux du Sénégal.",
     ],
   },
 ];
@@ -124,7 +124,7 @@ const PrivacyPolicyPage = () => {
           </h1>
           <div className="mt-8 max-w-4xl space-y-5 text-lg font-medium leading-relaxed text-foreground/75 md:text-xl">
             <p>
-              La présente politique de confidentialité décrit comment The FABRIQUE (« The FABRIQUE », « nous », « notre »
+              La présente politique de confidentialité décrit comment CLEVER AFRICA (« CLEVER AFRICA », « nous », « notre »
               ou « nos ») collecte, utilise et protège les informations lorsque vous visitez notre site et utilisez nos
               services.
             </p>
@@ -156,8 +156,8 @@ const PrivacyPolicyPage = () => {
             <div className="space-y-5 text-base font-medium leading-relaxed text-foreground/75 md:text-lg">
               <p>Pour toute question relative à cette politique de confidentialité ou à l'utilisation de notre site, vous pouvez nous contacter :</p>
               <address className="not-italic font-bold text-foreground">
-                The FABRIQUE<br />
-                Kigali, Rwanda<br />
+                CLEVER AFRICA<br />
+                Dakar, Sénégal<br />
                 E-mail : <a className="text-primary underline underline-offset-4" href="mailto:hello@methodesclever.com">hello@methodesclever.com</a>
               </address>
               <p>En accédant à ce site et en l'utilisant, vous reconnaissez avoir lu, compris et accepté la présente politique de confidentialité.</p>
